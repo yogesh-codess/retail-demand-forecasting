@@ -59,4 +59,4 @@ Forecast accuracy on simulated series does not establish real retail performance
 
 6 of 6 local tests passed. 4,380 synthetic observations across 6 SKUs; empirical test band coverage 88.69%. These results are measured on the deterministic simulated data, not real retail sales.
 
-Full measured metrics: [demo_metrics.json](reports/demo_metrics.json). Local runtime versions: [environment.json](reports/environment.json). CI workflow is included but remote CI has not been run yet.
+Full measured metrics: [demo_metrics.json](reports/demo_metrics.json). Local runtime versions: [environment.json](reports/environment.json). [GitHub Actions verification](https://github.com/yogesh-codess/retail-demand-forecasting/actions/runs/53084897189): dependency installation, tests and the complete training workflow passed on Python 3.11 and 3.12.
