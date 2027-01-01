@@ -1,0 +1,24 @@
+{
+  "training_cutoff": "2024-12-03",
+  "horizon": 28,
+  "calibration_windows": 3,
+  "calibration_rows": 504,
+  "test_rows": 168,
+  "model": {
+    "mae": 8.483401418821693,
+    "rmse": 10.536290818966142,
+    "wape": 0.09312672754587327,
+    "bias": -3.5528744905330325
+  },
+  "seasonal_naive": {
+    "mae": 10.928571428571429,
+    "rmse": 13.479260966035053,
+    "wape": 0.11996863565081024,
+    "bias": -3.4285714285714284
+  },
+  "interval_radius": 16.582205489390727,
+  "interval_empirical_coverage": 0.8869047619047619,
+  "dataset": "simulated retail data",
+  "observations": 4380,
+  "skus": 6
+}
